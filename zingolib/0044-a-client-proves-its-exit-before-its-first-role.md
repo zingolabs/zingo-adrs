@@ -211,3 +211,26 @@ below the SOCKS5 seam changes. The raw-client probe engine — one
 bootstrapped client probing many providers at ~3.5 s each — is the
 named follow-up if proving births ever dominate boot, and it would
 also let the Clutch narrow at every demand site.
+
+## Correction of 2026-12-02
+
+This record reports that a quarter to a third of Nym Exit Nodes carry
+nothing. The measurement was sound and its attribution was not. Exit Node
+discovery admitted every described node that publishes a network requester
+address, and every Nym node publishes one whatever roles it declares. A
+census of the Nym directory on 2026-12-02 counted 906 nodes in that
+population, of which 254 do not declare the exit role: 28%, which is the
+rate this record reports. The silent draws were draws of nodes that are
+not exits, not of exits that had died.
+
+zingolib pull request 3275 restricts discovery to nodes that declare the
+exit role. Over that population, 30 live births of 30 carried the Sentinel
+on 2026-12-02. The trial had no unfiltered arm on the same day, so the
+comparison is against the rate recorded here. zingolib issue 3277 tracks
+the budgets that were sized for the old rate.
+
+The decision stands: a client still proves its exit at its birth. What
+changes is the Context's account of cost. The four-exit Clutch and the
+pool complements hedged against a population in which about one draw in
+four could not carry traffic, and that hedge now faces a population in
+which the trial found no such draw.

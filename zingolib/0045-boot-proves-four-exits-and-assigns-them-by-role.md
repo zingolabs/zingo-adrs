@@ -196,3 +196,26 @@ pointed at exits: `charge_phase` already types the party a failure
 charges, and `NodeHealthIndex` records only the verdicts a birth or a
 disposal writes. Charging tunnel-phase failures against the bound exit is
 new bookkeeping, not a new judgement.
+
+## Correction of 2026-12-02
+
+This record reports that a quarter to a third of Nym Exit Nodes carry
+nothing. The measurement was sound and its attribution was not. Exit Node
+discovery admitted every described node that publishes a network requester
+address, and every Nym node publishes one whatever roles it declares. A
+census of the Nym directory on 2026-12-02 counted 906 nodes in that
+population, of which 254 do not declare the exit role: 28%, which is the
+rate this record reports. The silent draws were draws of nodes that are
+not exits, not of exits that had died.
+
+zingolib pull request 3275 restricts discovery to nodes that declare the
+exit role. Over that population, 30 live births of 30 carried the Sentinel
+on 2026-12-02. The trial had no unfiltered arm on the same day, so the
+comparison is against the rate recorded here. zingolib issue 3277 tracks
+the budgets that were sized for the old rate.
+
+This correction does not re-decide the record. Its Context weighs the
+Clutch's hedge, and the boot's width of four, against a quarter to a third
+of exits carrying nothing. Against the filtered population that hedge buys
+less than the record supposes, so the width should be measured again
+before this record moves to accepted.

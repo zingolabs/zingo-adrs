@@ -168,3 +168,31 @@ spawned child and the mobile host without a per-platform budget.
 evidence of a completed round trip — or this ADR describes an intention
 rather than a guarantee. The glossary lost an entry on 2026-08-13 for
 exactly that failing.
+
+## Correction of 2026-12-02
+
+This record reports that a quarter to a third of Nym Exit Nodes carry
+nothing. The measurement was sound and its attribution was not. Exit Node
+discovery admitted every described node that publishes a network requester
+address, and every Nym node publishes one whatever roles it declares. A
+census of the Nym directory on 2026-12-02 counted 906 nodes in that
+population, of which 254 do not declare the exit role: 28%, which is the
+rate this record reports. The silent draws were draws of nodes that are
+not exits, not of exits that had died.
+
+zingolib pull request 3275 restricts discovery to nodes that declare the
+exit role. Over that population, 30 live births of 30 carried the Sentinel
+on 2026-12-02. The trial had no unfiltered arm on the same day, so the
+comparison is against the rate recorded here. zingolib issue 3277 tracks
+the budgets that were sized for the old rate.
+
+The decision stands. A Sentinel still tells an exit that carries nothing
+from a cohort that is slow, and thirty births do not show that no exit
+ever fails. The finding that a silent exit stayed silent when re-probed
+agrees with the corrected cause: a node that does not serve exit traffic
+never begins to.
+
+What changes is the expectation in Consequences. The estimate that a sweep
+burns six exits about once in four thousand attempts assumed one exit in
+four dead, and the statement that "the exits die at the same rate as ever"
+described nodes that were never exits.
