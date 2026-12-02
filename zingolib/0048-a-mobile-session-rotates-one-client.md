@@ -154,3 +154,29 @@ Rotating with no traffic to unlink spends battery to hide nothing, so the
 cadence may want to follow activity rather than the clock. This is exactly
 the kind of judgement the policy trait exists to delegate, so it may need
 no answer here at all.
+
+## Correction of 2026-12-02
+
+This record reports that a quarter to a third of Nym Exit Nodes carry
+nothing. The measurement was sound and its attribution was not. Exit Node
+discovery admitted every described node that publishes a network requester
+address, and every Nym node publishes one whatever roles it declares. A
+census of the Nym directory on 2026-12-02 counted 906 nodes in that
+population, of which 254 do not declare the exit role: 28%, which is the
+rate this record reports. The silent draws were draws of nodes that are
+not exits, not of exits that had died.
+
+zingolib pull request 3275 restricts discovery to nodes that declare the
+exit role. Over that population, 30 live births of 30 carried the Sentinel
+on 2026-12-02. The trial had no unfiltered arm on the same day, so the
+comparison is against the rate recorded here. zingolib issue 3277 tracks
+the budgets that were sized for the old rate.
+
+The Context's arithmetic changes with it. In the trial of 2026-12-02 an
+exit announced in a mean of 5408 milliseconds with a standard deviation of
+607 over 30 births, and a Sentinel round trip averaged 1072 milliseconds.
+One proof therefore cost about 6.5 seconds, and each of the 30 succeeded
+at the first attempt, where this record expects 70%.
+
+The decision stands. It rests on the standing cost of a client, which
+this correction does not touch.

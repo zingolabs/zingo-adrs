@@ -149,3 +149,28 @@ the mechanism; what a restart inherits is unruled.
 Whether the wallet observes host health at all, or only conduit health. The
 fail-closed resolver needs no more than "my conduit no longer serves", but
 a user interface may want to distinguish a lost host from a lost exit.
+
+## Correction of 2026-12-02
+
+This record reports that a quarter to a third of Nym Exit Nodes carry
+nothing. The measurement was sound and its attribution was not. Exit Node
+discovery admitted every described node that publishes a network requester
+address, and every Nym node publishes one whatever roles it declares. A
+census of the Nym directory on 2026-12-02 counted 906 nodes in that
+population, of which 254 do not declare the exit role: 28%, which is the
+rate this record reports. The silent draws were draws of nodes that are
+not exits, not of exits that had died.
+
+zingolib pull request 3275 restricts discovery to nodes that declare the
+exit role. Over that population, 30 live births of 30 carried the Sentinel
+on 2026-12-02. The trial had no unfiltered arm on the same day, so the
+comparison is against the rate recorded here. zingolib issue 3277 tracks
+the budgets that were sized for the old rate.
+
+Two passages lean on the rate. The Context calls mobile's uniform draw "a
+materially worse draw" against a population where roughly 30% of exits
+carry nothing, and the rejection of a stateless desktop says that
+discarding the health index "makes every birth pay a coin flip". Over the
+filtered population a uniform draw met no silent exit in 30 births, so the
+health index buys less than those passages suppose. This correction does
+not decide whether that reopens the rejected option.
