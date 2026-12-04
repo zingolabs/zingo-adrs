@@ -242,5 +242,6 @@ cargo run --manifest-path tools/workbench/Cargo.toml -- --write .
 | 0063 | [A session attaches to one indexer, the zingolabs endpoint by default](zingolib/0063-a-session-attaches-to-one-indexer.md) | proposed |
 | 0064 | [Releases are cut from dev, and the stable branch is retired](zingolib/0064-releases-are-cut-from-dev.md) | accepted |
 | 0071 | [A birth binds one declared exit, and its first task proves it](zingolib/0071-a-birth-binds-one-declared-exit-and-its-first-task-proves-it.md) | proposed |
+| 0072 | [The wallet owns the Nym client in process](zingolib/0072-the-wallet-owns-the-nym-client-in-process.md) | proposed |
 
 <!-- records-index:end -->
